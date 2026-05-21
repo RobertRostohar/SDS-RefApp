@@ -27,6 +27,20 @@ solution:
         - set:
           images:
             - project-context: DataTest.Debug
+              load: symbols
+            - image: $OutDir()$/Appli-trusted.bin
+              load-offset: 0x70100000
+              load: image
+          debugger:
+            name: ST-Link@pyOCD
+            clock: 4000000
+            protocol: swd
+      memory:
+        - name: Ext-Flash
+          access: rx
+          start: 0x70100000
+          size: 0x00100000
+          algorithm: ExtMemLoader.axf
       device: STM32N657X0HxQ
       board: STM32N6570-DK:Rev.C
       variables:
