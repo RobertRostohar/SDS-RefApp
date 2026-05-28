@@ -1,5 +1,0 @@
-CompileFlags:
-  CompilationDatabase: d:\GitHub\RobertRostohar\SDS-RefApp\STM32N6570-DK\SDS\out\DataTest\STM32N657X0HxQ\Debug
-  Add:
-    - -include
-    - d:\GitHub\RobertRostohar\SDS-RefApp\STM32N6570-DK\SDS\out\DataTest\STM32N657X0HxQ\Debug\compile_macros.h
